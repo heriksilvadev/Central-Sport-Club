@@ -1,6 +1,6 @@
 # Central Sport Club — Site Institucional
 
-Site oficial do **Central Sport Club**, clube social e esportivo fundado em 1922 em Barra do Piraí (RJ). Desenvolvido do zero em React, com área logada exclusiva para sócios.
+Site genérico do **Central Sport Club**, clube social e esportivo fundado em 1922 em Barra do Piraí (RJ). Desenvolvido do zero em React, com área logada exclusiva para sócios.
 
 ## Sobre o projeto
 
